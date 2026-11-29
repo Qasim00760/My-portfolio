@@ -128,6 +128,15 @@ window.PROJECTS = [
     github: "https://github.com/Qasim00760/road-pothole-detection",
     live: "https://qasim00760.github.io/road-pothole-detection/"
   },
+  {
+    title: "Currency Note Recognition",
+    category: "computer-vision",
+    description: "Recognises Afghani and Pakistani Rupee notes from an uploaded or camera photo and shows the currency, value and confidence. A MobileNetV2 fine tuned on 13 note classes, served with Streamlit.",
+    tech: ["PyTorch", "MobileNetV2", "Transfer Learning", "Streamlit"],
+    image: "assets/images/currency-note-recognition.jpg?v=1",
+    github: "https://github.com/Qasim00760/currency-note-recognition",
+    live: "https://currency-note-recognition.streamlit.app/"
+  },
 
   // ---- Generative AI ----
   {
