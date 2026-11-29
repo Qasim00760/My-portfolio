@@ -122,11 +122,11 @@ window.PROJECTS = [
   {
     title: "Road Pothole Detection",
     category: "computer-vision",
-    description: "A YOLO model that finds potholes in road images, served through a Streamlit web app.",
-    tech: ["YOLO", "Computer Vision", "Streamlit"],
-    image: "assets/images/Road_pethole_detection.png",
-    github: "https://github.com/Qasim00760/road_pothole_detection",
-    live: "https://roadpotholedetection-clragj4gnyy8v4jo2ojc68.streamlit.app/"
+    description: "Surveys road damage from a moving car: a YOLOv8 model spots potholes in a dashboard camera feed or photo and logs each one with time, size and GPS position, exportable to CSV with map links. Runs in the browser with ONNX Runtime Web.",
+    tech: ["YOLOv8", "ONNX Runtime Web", "WebGPU", "React", "Node.js", "Geolocation API"],
+    image: "assets/images/road-pothole-detection.jpg?v=1",
+    github: "https://github.com/Qasim00760/road-pothole-detection",
+    live: "https://qasim00760.github.io/road-pothole-detection/"
   },
 
   // ---- Generative AI ----
