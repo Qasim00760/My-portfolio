@@ -136,18 +136,10 @@ window.PROJECTS = [
     image: "assets/images/currency-note-recognition.jpg?v=1",
     github: "https://github.com/Qasim00760/currency-note-recognition",
     live: "https://currency-note-recognition.streamlit.app/"
-  },
+  }
 
   // ---- Generative AI ----
-  {
-    title: "NexaVerse",
-    category: "generative-ai",
-    description: "An LLM-powered assistant that uses AI agents to answer questions with context from your own data.",
-    tech: ["Generative AI", "LLMs", "AI Agents"],
-    image: "assets/images/NexaVerse.png",
-    github: "https://github.com/Qasim00760/NexaVerse",
-    live: ""
-  }
+  // Add entries with category "generative-ai" here.
 
   // ---- AI Agents / AI Automation ----
   // Add entries with category "ai-agents" or "ai-automation" here.
