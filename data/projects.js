@@ -147,6 +147,15 @@ window.PROJECTS = [
     image: "assets/images/careerbridge-ai.jpg?v=1",
     github: "https://github.com/Qasim00760/careerbridge-ai",
     live: "https://careerbridge-ai-delta.vercel.app/"
+  },
+  {
+    title: "BuzzReach Content Rewriter",
+    category: "generative-ai",
+    description: "Turns one article into an X thread, a LinkedIn post and an email newsletter that keep the same message. A three step prompt chain with a consistency check, four tones and Gemini with a Groq backup.",
+    tech: ["Node.js", "Express", "Gemini", "Groq", "React"],
+    image: "assets/images/buzzreach-content-rewriter.jpg?v=1",
+    github: "https://github.com/Qasim00760/buzzreach-content-rewriter",
+    live: "https://buzzreach-content-rewriter.vercel.app/"
   }
 
   // ---- AI Agents / AI Automation ----
