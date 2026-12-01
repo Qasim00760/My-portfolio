@@ -136,10 +136,18 @@ window.PROJECTS = [
     image: "assets/images/currency-note-recognition.jpg?v=1",
     github: "https://github.com/Qasim00760/currency-note-recognition",
     live: "https://currency-note-recognition.streamlit.app/"
-  }
+  },
 
   // ---- Generative AI ----
-  // Add entries with category "generative-ai" here.
+  {
+    title: "CareerBridge AI",
+    category: "generative-ai",
+    description: "Paste a job ad and your details to get a resume and cover letter written for that job. Gemini with a Groq backup, keyword match and fact checks, 10 designs and real PDF download.",
+    tech: ["Node.js", "Express", "Gemini", "Groq", "React"],
+    image: "assets/images/careerbridge-ai.jpg?v=1",
+    github: "https://github.com/Qasim00760/careerbridge-ai",
+    live: "https://careerbridge-ai-delta.vercel.app/"
+  }
 
   // ---- AI Agents / AI Automation ----
   // Add entries with category "ai-agents" or "ai-automation" here.
