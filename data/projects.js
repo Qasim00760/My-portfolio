@@ -156,6 +156,15 @@ window.PROJECTS = [
     image: "assets/images/buzzreach-content-rewriter.jpg?v=1",
     github: "https://github.com/Qasim00760/buzzreach-content-rewriter",
     live: "https://buzzreach-content-rewriter.vercel.app/"
+  },
+  {
+    title: "TalkReel AI",
+    category: "generative-ai",
+    description: "Type a topic and upload a photo to get a short talking video. The app writes the script, reads it aloud and makes the photo speak it, with your approval before each step. Gemini with a Groq backup, ElevenLabs voice and SadTalker.",
+    tech: ["Node.js", "React", "Gemini", "Groq", "ElevenLabs", "SadTalker"],
+    image: "assets/images/talkreel-ai.jpg?v=1",
+    github: "https://github.com/Qasim00760/talkreel-ai",
+    live: "https://talkreel-ai.vercel.app/"
   }
 
   // ---- AI Agents / AI Automation ----
