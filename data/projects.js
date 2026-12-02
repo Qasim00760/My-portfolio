@@ -144,7 +144,7 @@ window.PROJECTS = [
     category: "generative-ai",
     description: "Paste a job ad and your details to get a resume and cover letter written for that job. Gemini with a Groq backup, keyword match and fact checks, 10 designs and real PDF download.",
     tech: ["Node.js", "Express", "Gemini", "Groq", "React"],
-    image: "assets/images/careerbridge-ai.jpg?v=1",
+    image: "assets/images/careerbridge-ai.jpg?v=2",
     github: "https://github.com/Qasim00760/careerbridge-ai",
     live: "https://careerbridge-ai-delta.vercel.app/"
   },
@@ -153,7 +153,7 @@ window.PROJECTS = [
     category: "generative-ai",
     description: "Turns one article into an X thread, a LinkedIn post and an email newsletter that keep the same message. A three step prompt chain with a consistency check, four tones and Gemini with a Groq backup.",
     tech: ["Node.js", "Express", "Gemini", "Groq", "React"],
-    image: "assets/images/buzzreach-content-rewriter.jpg?v=1",
+    image: "assets/images/buzzreach-content-rewriter.jpg?v=2",
     github: "https://github.com/Qasim00760/buzzreach-content-rewriter",
     live: "https://buzzreach-content-rewriter.vercel.app/"
   },
@@ -162,7 +162,7 @@ window.PROJECTS = [
     category: "generative-ai",
     description: "Type a topic and upload a photo to get a short talking video. The app writes the script, reads it aloud and makes the photo speak it, with your approval before each step. Gemini with a Groq backup, ElevenLabs voice and SadTalker.",
     tech: ["Node.js", "React", "Gemini", "Groq", "ElevenLabs", "SadTalker"],
-    image: "assets/images/talkreel-ai.jpg?v=1",
+    image: "assets/images/talkreel-ai.jpg?v=2",
     github: "https://github.com/Qasim00760/talkreel-ai",
     live: "https://talkreel-ai.vercel.app/"
   }
