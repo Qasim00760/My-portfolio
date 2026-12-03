@@ -7,7 +7,7 @@
  */
 
 const CACHE_NAME   = 'qasim-portfolio-v10';
-const STATIC_CACHE = 'qasim-static-v12';
+const STATIC_CACHE = 'qasim-static-v13';
 const CDN_CACHE    = 'qasim-cdn-v5';
 
 // ---- Core local assets to pre-cache on install ----
@@ -17,7 +17,7 @@ const LOCAL_ASSETS = [
   './assets/css/style.css',
   './assets/js/script.js',
   './data/projects.js',
-  './assets/images/profile.jpg',
+  './assets/images/profile.jpg?v=2',
   './manifest.json'
 ];
 
