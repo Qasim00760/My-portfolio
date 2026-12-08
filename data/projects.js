@@ -180,7 +180,7 @@ window.PROJECTS = [
     category: "generative-ai",
     description: "A small shop uploads one product photo and types one line, and gets a finished video ad. The app writes the script, reads it aloud and builds the video in the browser with FFmpeg: slow zoom or pan, text timed to the voice, and a closing card with the price. The owner approves each step.",
     tech: ["React", "Node.js", "Groq", "Gemini", "ElevenLabs", "FFmpeg"],
-    image: "assets/images/ai-ad-maker.jpg",
+    image: "assets/images/ai-ad-maker.jpg?v=2",
     github: "https://github.com/Qasim00760/ai-ad-maker",
     live: "https://ai-ad-maker.vercel.app/"
   }
