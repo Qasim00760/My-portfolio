@@ -165,6 +165,15 @@ window.PROJECTS = [
     image: "assets/images/talkreel-ai.jpg?v=2",
     github: "https://github.com/Qasim00760/talkreel-ai",
     live: "https://talkreel-ai.vercel.app/"
+  },
+  {
+    title: "Pakistan Law Helper",
+    category: "generative-ai",
+    description: "Ask about Pakistani law in English, Urdu or Roman Urdu and get an answer taken only from the text of 11 laws, with the law, year and section for every point. Hybrid search finds the sections, and the app checks every citation before showing the answer.",
+    tech: ["Python", "Streamlit", "FAISS", "BM25", "Gemini", "Groq"],
+    image: "assets/images/pakistan-law-helper.jpg",
+    github: "https://github.com/Qasim00760/pakistan-law-helper",
+    live: "https://pk-law-guide.streamlit.app/"
   }
 
   // ---- AI Agents / AI Automation ----
