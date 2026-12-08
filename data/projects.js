@@ -174,6 +174,15 @@ window.PROJECTS = [
     image: "assets/images/pakistan-law-helper.jpg",
     github: "https://github.com/Qasim00760/pakistan-law-helper",
     live: "https://pk-law-guide.streamlit.app/"
+  },
+  {
+    title: "AI Ad Maker",
+    category: "generative-ai",
+    description: "A small shop uploads one product photo and types one line, and gets a finished video ad. The app writes the script, reads it aloud and builds the video in the browser with FFmpeg: slow zoom or pan, text timed to the voice, and a closing card with the price. The owner approves each step.",
+    tech: ["React", "Node.js", "Groq", "Gemini", "ElevenLabs", "FFmpeg"],
+    image: "assets/images/ai-ad-maker.jpg",
+    github: "https://github.com/Qasim00760/ai-ad-maker",
+    live: "https://ai-ad-maker.vercel.app/"
   }
 
   // ---- AI Agents / AI Automation ----
