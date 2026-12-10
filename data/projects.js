@@ -183,8 +183,17 @@ window.PROJECTS = [
     image: "assets/images/ai-ad-maker.jpg?v=2",
     github: "https://github.com/Qasim00760/ai-ad-maker",
     live: "https://ai-ad-maker.vercel.app/"
-  }
+  },
 
   // ---- AI Agents / AI Automation ----
   // Add entries with category "ai-agents" or "ai-automation" here.
+  {
+    title: "AI Social Media Content Agent",
+    category: "ai-agents",
+    description: "Give one idea and a team of agents makes the post: a Text Agent writes a caption for each platform, a Design Agent codes the image in HTML and CSS for each platform size, and an Orchestrator checks both and sends weak work back. After approval it publishes to LinkedIn, Facebook and Instagram.",
+    tech: ["React", "Node.js", "Groq", "Gemini", "Puppeteer", "Supabase"],
+    image: "assets/images/ai-social-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-social-agent",
+    live: "https://ai-social-agent-cajm.vercel.app/"
+  }
 ];
