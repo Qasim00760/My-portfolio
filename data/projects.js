@@ -195,5 +195,14 @@ window.PROJECTS = [
     image: "assets/images/ai-social-agent.jpg",
     github: "https://github.com/Qasim00760/ai-social-agent",
     live: "https://ai-social-agent-cajm.vercel.app/"
+  },
+  {
+    title: "AI Business Development Agent",
+    category: "ai-agents",
+    description: "A team of agents takes a target list to booked meetings. They find and research leads, write a personal first email, send on a schedule, follow up once, sort every reply, ask interested leads qualifying questions and book a call on Cal.com. The owner approves the leads and a sample email before anything is sent.",
+    tech: ["React", "Express", "Supabase", "Groq", "Gemini", "Cal.com"],
+    image: "assets/images/ai-business-development-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-business-development-agent",
+    live: "https://ai-business-development-agent.vercel.app/"
   }
 ];
