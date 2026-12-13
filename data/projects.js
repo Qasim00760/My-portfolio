@@ -204,5 +204,14 @@ window.PROJECTS = [
     image: "assets/images/ai-business-development-agent.jpg",
     github: "https://github.com/Qasim00760/ai-business-development-agent",
     live: "https://ai-business-development-agent.vercel.app/"
+  },
+  {
+    title: "AI Presentation Designer Agent",
+    category: "ai-agents",
+    description: "Seven agents turn a prompt and notes into a professionally designed PowerPoint. They plan the deck, write the slides, draw diagrams in the deck colors, pick photos, lay out every slide on one grid, check it against a design standard and export a .pptx where every text box, photo and diagram stays editable.",
+    tech: ["React", "Node.js", "Groq", "Gemini", "Mermaid", "pptxgenjs", "Supabase"],
+    image: "assets/images/ai-presentation-designer-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-presentation-designer-agent",
+    live: "https://ai-presentation-designer-agent.vercel.app/"
   }
 ];
