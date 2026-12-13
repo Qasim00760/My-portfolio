@@ -213,5 +213,14 @@ window.PROJECTS = [
     image: "assets/images/ai-presentation-designer-agent.jpg",
     github: "https://github.com/Qasim00760/ai-presentation-designer-agent",
     live: "https://ai-presentation-designer-agent.vercel.app/"
+  },
+  {
+    title: "AI Website Builder Agent",
+    category: "ai-agents",
+    description: "Describe a business and five agents build its landing page. They plan the sections, find photos and icons, write React and Tailwind code and a working contact form, review each other's work and show a live preview you can change in plain words. Every command, from npm install to publishing on Vercel, waits for your Allow.",
+    tech: ["React", "Express", "Tailwind CSS", "Gemini", "Vercel Sandbox", "Supabase"],
+    image: "assets/images/ai-website-builder-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-website-builder-agent",
+    live: "https://ai-website-builder-agent-psi.vercel.app/"
   }
 ];
