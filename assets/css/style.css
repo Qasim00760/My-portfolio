@@ -26,6 +26,9 @@
   --radius: 20px;
   --radius-pill: 999px;
 
+  --feature: #0E7A57;
+  --feature-soft: rgba(14, 122, 87, 0.08);
+
   --font-head: "Space Grotesk", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
@@ -55,6 +58,8 @@
   --about-muted: #A3A9B8;
   --about-line: #1F2430;
   --shadow: rgba(0, 0, 0, 0.5);
+  --feature: #45C99A;
+  --feature-soft: rgba(69, 201, 154, 0.1);
 }
 
 /*-----------------------------------*\
@@ -447,6 +452,62 @@ button { cursor: pointer; background: none; border: 0; }
 
 .project-link::after { content: " \2197"; }
 
+/* feature card: one wide card across the row (layout: "feature" in projects.js) */
+.project-card--feature {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  border-color: var(--feature);
+  box-shadow: inset 4px 0 0 var(--feature);
+}
+
+.project-card--feature:hover { border-color: var(--feature); }
+
+.project-card--feature .project-img {
+  flex: 0 0 54%;
+  aspect-ratio: 16 / 10;
+  border-bottom: 0;
+  border-right: 1px solid var(--border);
+}
+
+.project-card--feature .project-body { padding: 32px; }
+
+.project-card--feature .project-category { color: var(--feature); }
+
+.project-card--feature .project-title { font-size: 26px; }
+
+.project-card--feature .project-tech .tag { background: var(--feature-soft); }
+
+.project-card--feature .project-link:hover { color: var(--feature); }
+
+.project-flow {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.flow-row {
+  display: grid;
+  grid-template-columns: 104px 1fr;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--feature-soft);
+  font-size: 13px;
+}
+
+.flow-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--feature);
+}
+
+.flow-steps { display: flex; flex-wrap: wrap; gap: 4px 8px; color: var(--text); }
+
+.flow-arrow { color: var(--muted); }
+
 .empty-state {
   padding: 64px 24px;
   text-align: center;
@@ -780,6 +841,12 @@ body, .nav, .stack, .tag, .hero-photo, .project-img, .empty-state, .service-card
 @media (max-width: 860px) {
   .menu-btn { display: flex; }
 
+  .project-card--feature { flex-direction: column; box-shadow: inset 0 4px 0 var(--feature); }
+
+  .project-card--feature .project-img { flex: none; border-right: 0; border-bottom: 1px solid var(--border); }
+
+  .project-card--feature .project-body { padding: 24px; }
+
   .nav {
     position: absolute;
     top: var(--header-h);
@@ -819,6 +886,8 @@ body, .nav, .stack, .tag, .hero-photo, .project-img, .empty-state, .service-card
 
   .project-grid,
   .service-grid { grid-template-columns: 1fr; }
+
+  .flow-row { grid-template-columns: 1fr; gap: 4px; }
 
   .hero-sub { font-size: 16px; }
 
