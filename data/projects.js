@@ -248,7 +248,7 @@ window.PROJECTS = [
       { label: "WhatsApp", steps: ["Message", "Gemini + Airtable", "Reply, owner inbox"] }
     ],
     tech: ["React", "TanStack Start", "n8n", "Shopify", "Airtable", "Gemini", "WhatsApp Business", "Supabase"],
-    image: "assets/images/pawanda-sales-automation.jpg",
+    image: "assets/images/pawanda-sales-automation.jpg?v=2",
     github: "https://github.com/Qasim00760/style-submit",
     live: "https://style-submit.lovable.app/"
   }

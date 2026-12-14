@@ -452,35 +452,47 @@ button { cursor: pointer; background: none; border: 0; }
 
 .project-link::after { content: " \2197"; }
 
-/* feature card: one wide card across the row (layout: "feature" in projects.js) */
+/* feature card: one wide banner card across the row (layout: "feature" in projects.js) */
 .project-card--feature {
   grid-column: 1 / -1;
-  flex-direction: row;
   border-color: var(--feature);
-  box-shadow: inset 4px 0 0 var(--feature);
+  box-shadow: inset 0 4px 0 var(--feature);
 }
 
 .project-card--feature:hover { border-color: var(--feature); }
 
 .project-card--feature .project-img {
-  flex: 0 0 54%;
-  display: flex;
-  align-items: center;
-  aspect-ratio: auto;
+  aspect-ratio: 16 / 7;
   background: linear-gradient(90deg, #082E24, #0D4F3D);
-  border-bottom: 0;
-  border-right: 1px solid var(--border);
 }
 
-.project-card--feature .project-img img { height: auto; aspect-ratio: 16 / 10; object-fit: contain; }
+.project-card--feature .project-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "cat   flow"
+    "title flow"
+    "desc  flow"
+    "desc  tech"
+    "links links";
+  grid-template-rows: auto auto auto 1fr auto;
+  column-gap: 48px;
+  padding: 32px;
+}
 
-.project-card--feature .project-body { padding: 32px; }
+.project-card--feature .project-category { grid-area: cat; color: var(--feature); }
 
-.project-card--feature .project-category { color: var(--feature); }
+.project-card--feature .project-title { grid-area: title; font-size: 28px; }
 
-.project-card--feature .project-title { font-size: 26px; }
+.project-card--feature .project-desc { grid-area: desc; margin-bottom: 0; }
+
+.project-card--feature .project-flow { grid-area: flow; align-self: start; }
+
+.project-card--feature .project-tech { grid-area: tech; align-self: start; margin-bottom: 0; }
 
 .project-card--feature .project-tech .tag { background: var(--feature-soft); }
+
+.project-card--feature .project-links { grid-area: links; margin-top: 24px; }
 
 .project-card--feature .project-link:hover { color: var(--feature); }
 
@@ -846,11 +858,20 @@ body, .nav, .stack, .tag, .hero-photo, .project-img, .empty-state, .service-card
 @media (max-width: 860px) {
   .menu-btn { display: flex; }
 
-  .project-card--feature { flex-direction: column; box-shadow: inset 0 4px 0 var(--feature); }
+  .project-card--feature .project-img { aspect-ratio: 16 / 10; }
 
-  .project-card--feature .project-img { flex: none; aspect-ratio: 16 / 10; border-right: 0; border-bottom: 1px solid var(--border); }
+  .project-card--feature .project-img img { object-position: 78% center; }
 
-  .project-card--feature .project-body { padding: 24px; }
+  .project-card--feature .project-body {
+    grid-template-columns: 1fr;
+    grid-template-areas: "cat" "title" "desc" "flow" "tech" "links";
+    grid-template-rows: auto;
+    padding: 24px;
+  }
+
+  .project-card--feature .project-desc { margin-bottom: 18px; }
+
+  .project-card--feature .project-tech { margin-bottom: 0; }
 
   .nav {
     position: absolute;
