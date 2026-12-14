@@ -222,5 +222,14 @@ window.PROJECTS = [
     image: "assets/images/ai-website-builder-agent.jpg",
     github: "https://github.com/Qasim00760/ai-website-builder-agent",
     live: "https://ai-website-builder-agent-psi.vercel.app/"
+  },
+  {
+    title: "AI Security Scanner Agent",
+    category: "ai-agents",
+    description: "Six agents check a website you own for known security issues. Nothing runs until ownership is proved with a DNS record or a file. They gather the site's technology, headers and TLS, run safe Nuclei checks chosen for the site, separate real issues from false alarms, rate each with CVSS and write a report on how to fix it.",
+    tech: ["React", "Express", "Nuclei", "Gemini", "Vercel Sandbox", "Supabase"],
+    image: "assets/images/ai-security-scanner-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-security-scanner-agent",
+    live: "https://ai-security-scanner-agent.vercel.app/"
   }
 ];

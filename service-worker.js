@@ -6,7 +6,7 @@
  * ============================================================
  */
 
-const CACHE_NAME   = 'qasim-portfolio-v16';
+const CACHE_NAME   = 'qasim-portfolio-v17';
 const STATIC_CACHE = 'qasim-static-v19';
 const CDN_CACHE    = 'qasim-cdn-v5';
 
