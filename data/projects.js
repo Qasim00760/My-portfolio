@@ -244,8 +244,8 @@ window.PROJECTS = [
     description: "Sales automation for Pawanda, an online store that sells second-hand shoes across Pakistan. The owner uploads photos and a rough description, and an n8n workflow writes the listing and creates the product in Shopify. Customers ask about stock, sizes and prices on the website chat or on WhatsApp and get answers with the real product photos, read from the same Airtable table.",
     flow: [
       { label: "Listing", steps: ["Upload form", "n8n", "Shopify product"] },
-      { label: "Website chat", steps: ["Customer question", "Gemini + Airtable", "Reply with photos"] },
-      { label: "WhatsApp", steps: ["Customer message", "Gemini + Airtable", "Reply and owner inbox"] }
+      { label: "Website chat", steps: ["Question", "Gemini + Airtable", "Reply with photos"] },
+      { label: "WhatsApp", steps: ["Message", "Gemini + Airtable", "Reply, owner inbox"] }
     ],
     tech: ["React", "TanStack Start", "n8n", "Shopify", "Airtable", "Gemini", "WhatsApp Business", "Supabase"],
     image: "assets/images/pawanda-sales-automation.jpg",
