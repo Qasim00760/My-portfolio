@@ -85,7 +85,7 @@ const el = function (tag, className, text) {
 const projectCard = function (project) {
   const li = el("li", "project-card");
   li.dataset.category = project.category;
-  if (project.layout === "feature") li.classList.add("project-card--feature");
+  if (project.accent === "green") li.classList.add("project-card--green");
 
   if (project.image) {
     const figure = el("figure", "project-img");
@@ -102,22 +102,6 @@ const projectCard = function (project) {
   body.appendChild(category);
   body.appendChild(el("h3", "project-title", project.title));
   body.appendChild(el("p", "project-desc", project.description));
-
-  if (project.flow && project.flow.length) {
-    const flow = el("ul", "project-flow");
-    project.flow.forEach(function (row) {
-      const item = el("li", "flow-row");
-      item.appendChild(el("span", "flow-label", row.label));
-      const steps = el("span", "flow-steps");
-      row.steps.forEach(function (step, i) {
-        if (i) steps.appendChild(el("span", "flow-arrow", "\u2192"));
-        steps.appendChild(el("span", "flow-step", step));
-      });
-      item.appendChild(steps);
-      flow.appendChild(item);
-    });
-    body.appendChild(flow);
-  }
 
   const tech = el("ul", "project-tech");
   (project.tech || []).forEach(function (t) { tech.appendChild(el("li", "tag", t)); });
