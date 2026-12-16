@@ -244,5 +244,14 @@ window.PROJECTS = [
     image: "assets/images/pawanda-sales-automation.jpg?v=3",
     github: "https://github.com/Qasim00760/style-submit",
     live: "https://style-submit.lovable.app/"
+  },
+  {
+    title: "AI Automation Agent",
+    category: "ai-automation",
+    description: "A personal assistant you control from one chat. Type a request in English or Roman Urdu and an n8n agent with Gemini adds todos, sets one time and recurring reminders, books Google Calendar meetings with Meet links, and sends emails and Slack messages, now or at a set time. It asks for missing details and confirms every action in the chat.",
+    tech: ["React", "TanStack Start", "n8n", "Gemini", "Supabase", "Google Calendar", "Gmail", "Slack"],
+    image: "assets/images/ai-automation-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-assistant-arrives",
+    live: "https://kindly-ai-start.lovable.app/"
   }
 ];
