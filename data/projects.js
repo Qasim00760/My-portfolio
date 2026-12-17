@@ -253,5 +253,14 @@ window.PROJECTS = [
     image: "assets/images/ai-automation-agent.jpg",
     github: "https://github.com/Qasim00760/ai-assistant-arrives",
     live: "https://kindly-ai-start.lovable.app/"
+  },
+  {
+    title: "Facebook Ad Campaign Automation",
+    category: "ai-automation",
+    description: "AdPilot, a step by step brief builder for Facebook and Instagram ad campaigns. The user fills six short steps (business, goal, location, audience, budget and creative) and sees a live feed preview as they type, in light or dark theme and on mobile. I built the frontend UI. The n8n backend that writes the ad copy and publishes the campaign was built by a teammate.",
+    tech: ["React", "Tailwind CSS", "Lovable", "n8n", "Facebook Ads"],
+    image: "assets/images/adpilot-facebook-ads.jpg",
+    github: "",
+    live: "https://adpilot-copy-compass.lovable.app/"
   }
 ];
