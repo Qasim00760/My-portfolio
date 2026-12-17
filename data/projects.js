@@ -241,7 +241,7 @@ window.PROJECTS = [
     accent: "violet",
     description: "The owner of Pawanda, a second-hand shoe store, fills one form with brand, size, price, a rough description and up to five labelled photos. The form sends them to an n8n webhook protected by a shared secret, and the workflow turns them into a finished listing and creates the product in Shopify.",
     tech: ["n8n", "Shopify", "React", "TanStack Start", "Lovable", "Webhooks"],
-    image: "assets/images/shopify-listing-automation.jpg",
+    image: "assets/images/shopify-listing-automation.jpg?v=3",
     github: "https://github.com/Qasim00760/style-submit",
     live: "https://style-submit.lovable.app/"
   },
@@ -251,7 +251,7 @@ window.PROJECTS = [
     accent: "amber",
     description: "A sales assistant for Pawanda's customers on WhatsApp and the website chat. A customer writes something like \"mujhe running shoes chahiye\" in Roman Urdu, Urdu or English, and Gemini answers from the live Airtable product list with sizes, prices and the real product photos. The owner reads every chat in an inbox, can reply by hand and pause the assistant for one customer.",
     tech: ["Gemini", "Airtable", "WhatsApp Business", "n8n", "Supabase", "React"],
-    image: "assets/images/whatsapp-ai-sales-agent.jpg",
+    image: "assets/images/whatsapp-ai-sales-agent.jpg?v=3",
     github: "https://github.com/Qasim00760/style-submit",
     live: "https://style-submit.lovable.app/chat"
   },
@@ -260,7 +260,7 @@ window.PROJECTS = [
     category: "ai-automation",
     description: "A personal assistant you control from one chat. Type a request in English or Roman Urdu and an n8n agent with Gemini adds todos, sets one time and recurring reminders, books Google Calendar meetings with Meet links, and sends emails and Slack messages, now or at a set time. It asks for missing details and confirms every action in the chat.",
     tech: ["React", "TanStack Start", "n8n", "Gemini", "Supabase", "Google Calendar", "Gmail", "Slack"],
-    image: "assets/images/ai-automation-agent.jpg",
+    image: "assets/images/ai-automation-agent.jpg?v=3",
     github: "https://github.com/Qasim00760/ai-assistant-arrives",
     live: "https://kindly-ai-start.lovable.app/"
   },
@@ -270,7 +270,7 @@ window.PROJECTS = [
     accent: "coral",
     description: "AdPilot, a step by step brief builder for Facebook and Instagram ad campaigns. The user fills six short steps (business, goal, location, audience, budget and creative) and sees a live feed preview as they type, in light or dark theme and on mobile. I built the frontend UI. The n8n backend that writes the ad copy and publishes the campaign was built by a teammate.",
     tech: ["React", "Tailwind CSS", "Lovable", "n8n", "Facebook Ads"],
-    image: "assets/images/adpilot-facebook-ads.jpg?v=2",
+    image: "assets/images/adpilot-facebook-ads.jpg?v=3",
     github: "https://github.com/Qasim00760/AdPilot",
     live: "https://adpilot-copy-compass.lovable.app/"
   },
@@ -280,7 +280,7 @@ window.PROJECTS = [
     accent: "teal",
     description: "A B2B social media workspace for LinkedIn, Instagram and Facebook. The user uploads images, a video or a PDF carousel, adds a topic and headline, reviews the AI captions written for each channel, then publishes at once or saves the post to an Airtable queue that a daily automation sends out. Pages for history, scheduling, the caption prompt and custom CSS. I built the frontend UI. The n8n backend is a separate part of the project.",
     tech: ["React", "Tailwind CSS", "Lovable", "n8n", "Airtable"],
-    image: "assets/images/devsil-social-studio.jpg",
+    image: "assets/images/devsil-social-studio.jpg?v=3",
     github: "",
     live: "https://dpsdevsil.lovable.app/"
   }
