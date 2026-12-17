@@ -201,10 +201,10 @@ const reply = function (query) {
   }
   if (/project|work|portfolio|built/.test(q)) return projectSummary();
   if (/skill|tech|stack|tool|language/.test(q)) {
-    return "Tech stack: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn, XGBoost, OpenCV, YOLO, LLMs, Ollama, n8n, Airtable, React, Tailwind, FastAPI, Node.js, Streamlit, Hugging Face, Git &amp; GitHub, Jupyter and VS Code.";
+    return "Tech stack: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn, XGBoost, PyTorch, OpenCV, YOLO, ONNX Runtime, LLMs, Gemini, Groq, Ollama, ElevenLabs, n8n, Airtable, Supabase, React, TypeScript, Tailwind, Node.js, Express, FastAPI, Streamlit, Puppeteer, Lovable, Vercel, Hugging Face, Git &amp; GitHub, Jupyter and VS Code.";
   }
   if (/service|hire|offer|freelance/.test(q)) {
-    return "Qasim offers Data Analytics, Machine Learning, Computer Vision, Generative AI, AI Agents Development, AI Automation, Deployment (Streamlit Cloud and Hugging Face Spaces) and Consultancy. He is available for freelance and full-time roles.";
+    return "Qasim offers Data Analytics, Machine Learning, Computer Vision, Generative AI, AI Agents Development, AI Automation, Deployment (Vercel, Netlify, Streamlit Cloud and Hugging Face Spaces) and Consultancy. He is available for freelance and full-time roles.";
   }
   if (/contact|email|phone|whatsapp|reach/.test(q)) {
     return 'Email: <a href="mailto:qasimktk160@gmail.com">qasimktk160@gmail.com</a><br>Phone / WhatsApp: <a href="https://wa.me/923305350857" target="_blank" rel="noopener">+92 330 5350857</a><br>Location: Karak, KPK, Pakistan';
