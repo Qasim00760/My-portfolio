@@ -6,8 +6,8 @@
  * ============================================================
  */
 
-const CACHE_NAME   = 'qasim-portfolio-v23';
-const STATIC_CACHE = 'qasim-static-v25';
+const CACHE_NAME   = 'qasim-portfolio-v24';
+const STATIC_CACHE = 'qasim-static-v26';
 const CDN_CACHE    = 'qasim-cdn-v5';
 
 // ---- Core local assets to pre-cache on install ----

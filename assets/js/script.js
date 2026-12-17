@@ -86,6 +86,7 @@ const projectCard = function (project) {
   const li = el("li", "project-card");
   li.dataset.category = project.category;
   if (project.accent === "green") li.classList.add("project-card--green");
+  if (project.accent === "coral") li.classList.add("project-card--coral");
 
   if (project.image) {
     const figure = el("figure", "project-img");

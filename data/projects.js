@@ -11,7 +11,7 @@
  *   image       - path to a screenshot in assets/images/
  *   github      - repository URL, or "" if none
  *   live        - live demo URL, or "" if none
- *   accent      - optional, "green" gives the card a green top edge and label
+ *   accent      - optional, "green" or "coral" gives the card a colored top edge and label
  *
  * Tabs with no projects show a "Projects coming soon" message automatically.
  */
@@ -257,9 +257,10 @@ window.PROJECTS = [
   {
     title: "Facebook Ad Campaign Automation",
     category: "ai-automation",
+    accent: "coral",
     description: "AdPilot, a step by step brief builder for Facebook and Instagram ad campaigns. The user fills six short steps (business, goal, location, audience, budget and creative) and sees a live feed preview as they type, in light or dark theme and on mobile. I built the frontend UI. The n8n backend that writes the ad copy and publishes the campaign was built by a teammate.",
     tech: ["React", "Tailwind CSS", "Lovable", "n8n", "Facebook Ads"],
-    image: "assets/images/adpilot-facebook-ads.jpg",
+    image: "assets/images/adpilot-facebook-ads.jpg?v=2",
     github: "",
     live: "https://adpilot-copy-compass.lovable.app/"
   }
