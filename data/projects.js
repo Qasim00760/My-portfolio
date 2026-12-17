@@ -11,7 +11,7 @@
  *   image       - path to a screenshot in assets/images/
  *   github      - repository URL, or "" if none
  *   live        - live demo URL, or "" if none
- *   accent      - optional, "green", "coral", "violet" or "amber" gives the card a colored top edge and label
+ *   accent      - optional, "green", "coral", "violet", "amber" or "teal" gives the card a colored top edge and label
  *
  * Tabs with no projects show a "Projects coming soon" message automatically.
  */
@@ -273,5 +273,15 @@ window.PROJECTS = [
     image: "assets/images/adpilot-facebook-ads.jpg?v=2",
     github: "",
     live: "https://adpilot-copy-compass.lovable.app/"
+  },
+  {
+    title: "Devsil Social Studio",
+    category: "ai-automation",
+    accent: "teal",
+    description: "A B2B social media workspace for LinkedIn, Instagram and Facebook. The user uploads images, a video or a PDF carousel, adds a topic and headline, reviews the AI captions written for each channel, then publishes at once or saves the post to an Airtable queue that a daily automation sends out. Pages for history, scheduling, the caption prompt and custom CSS. I built the frontend UI. The n8n backend is a separate part of the project.",
+    tech: ["React", "Tailwind CSS", "Lovable", "n8n", "Airtable"],
+    image: "assets/images/devsil-social-studio.jpg",
+    github: "",
+    live: "https://dpsdevsil.lovable.app/"
   }
 ];
