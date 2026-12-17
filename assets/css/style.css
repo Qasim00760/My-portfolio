@@ -30,6 +30,10 @@
   --feature-soft: rgba(14, 122, 87, 0.08);
   --coral: #C8442A;
   --coral-soft: rgba(200, 68, 42, 0.08);
+  --violet: #4B32C3;
+  --violet-soft: rgba(75, 50, 195, 0.08);
+  --amber: #A86A0C;
+  --amber-soft: rgba(244, 178, 62, 0.16);
 
   --font-head: "Space Grotesk", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
@@ -64,6 +68,10 @@
   --feature-soft: rgba(69, 201, 154, 0.1);
   --coral: #F07A57;
   --coral-soft: rgba(240, 122, 87, 0.1);
+  --violet: #9D8BF2;
+  --violet-soft: rgba(157, 139, 242, 0.12);
+  --amber: #F4B23E;
+  --amber-soft: rgba(244, 178, 62, 0.12);
 }
 
 /*-----------------------------------*\
@@ -483,6 +491,34 @@ button { cursor: pointer; background: none; border: 0; }
 .project-card--coral .project-tech .tag { background: var(--coral-soft); }
 
 .project-card--coral .project-link:hover { color: var(--coral); }
+
+/* violet accent card (accent: "violet" in projects.js) */
+.project-card--violet {
+  border-color: var(--violet);
+  box-shadow: inset 0 4px 0 var(--violet);
+}
+
+.project-card--violet:hover { border-color: var(--violet); }
+
+.project-card--violet .project-category { color: var(--violet); }
+
+.project-card--violet .project-tech .tag { background: var(--violet-soft); }
+
+.project-card--violet .project-link:hover { color: var(--violet); }
+
+/* amber accent card (accent: "amber" in projects.js) */
+.project-card--amber {
+  border-color: var(--amber);
+  box-shadow: inset 0 4px 0 var(--amber);
+}
+
+.project-card--amber:hover { border-color: var(--amber); }
+
+.project-card--amber .project-category { color: var(--amber); }
+
+.project-card--amber .project-tech .tag { background: var(--amber-soft); }
+
+.project-card--amber .project-link:hover { color: var(--amber); }
 
 .empty-state {
   padding: 64px 24px;

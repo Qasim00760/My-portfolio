@@ -11,7 +11,7 @@
  *   image       - path to a screenshot in assets/images/
  *   github      - repository URL, or "" if none
  *   live        - live demo URL, or "" if none
- *   accent      - optional, "green" or "coral" gives the card a colored top edge and label
+ *   accent      - optional, "green", "coral", "violet" or "amber" gives the card a colored top edge and label
  *
  * Tabs with no projects show a "Projects coming soon" message automatically.
  */
@@ -236,14 +236,24 @@ window.PROJECTS = [
 
   // AI Automation
   {
-    title: "Pawanda Sales Automation",
+    title: "Shopify Listing Automation",
     category: "ai-automation",
-    accent: "green",
-    description: "Sales automation for Pawanda, a second-hand shoe store. The owner uploads photos and a rough note, and an n8n workflow writes the listing and creates it in Shopify. Customers ask about stock, sizes and prices on the website chat or WhatsApp and get answers with real product photos from Airtable.",
-    tech: ["React", "TanStack Start", "n8n", "Shopify", "Airtable", "Gemini", "WhatsApp Business", "Supabase"],
-    image: "assets/images/pawanda-sales-automation.jpg?v=3",
+    accent: "violet",
+    description: "The owner of Pawanda, a second-hand shoe store, fills one form with brand, size, price, a rough description and up to five labelled photos. The form sends them to an n8n webhook protected by a shared secret, and the workflow turns them into a finished listing and creates the product in Shopify.",
+    tech: ["n8n", "Shopify", "React", "TanStack Start", "Lovable", "Webhooks"],
+    image: "assets/images/shopify-listing-automation.jpg",
     github: "https://github.com/Qasim00760/style-submit",
     live: "https://style-submit.lovable.app/"
+  },
+  {
+    title: "WhatsApp AI Sales Agent",
+    category: "ai-automation",
+    accent: "amber",
+    description: "A sales assistant for Pawanda's customers on WhatsApp and the website chat. A customer writes something like \"mujhe running shoes chahiye\" in Roman Urdu, Urdu or English, and Gemini answers from the live Airtable product list with sizes, prices and the real product photos. The owner reads every chat in an inbox, can reply by hand and pause the assistant for one customer.",
+    tech: ["Gemini", "Airtable", "WhatsApp Business", "n8n", "Supabase", "React"],
+    image: "assets/images/whatsapp-ai-sales-agent.jpg",
+    github: "https://github.com/Qasim00760/style-submit",
+    live: "https://style-submit.lovable.app/chat"
   },
   {
     title: "AI Automation Agent",
