@@ -1,44 +1,49 @@
-# vCard - Personal portfolio
+# Muhammad Qasim | Portfolio
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+Personal portfolio of Muhammad Qasim, Full Stack AI Developer from Karak, Pakistan.
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+Live site: [qasim.devsil.com](https://qasim.devsil.com)
 
-## Demo
+![Portfolio home page](./website-demo-image/desktop.png)
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## What is on the site
 
-## Prerequisites
+- 28 projects in six tabs: Data Analytics, Machine Learning, Computer Vision, Generative AI, AI Agents and AI Automation
+- A live demo and source code link for each project
+- Services, education, certification and contact details
+- A downloadable CV
+- A small assistant that answers questions about the projects, skills and contact details, running in the browser from the site's own data
 
-Before you begin, ensure you have met the following requirements:
+## Built with
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+HTML, CSS and plain JavaScript, hosted on GitHub Pages with a custom domain. The project cards are generated from `data/projects.js`, so adding a project means adding one entry there and one cover image in `assets/images`.
 
-## Installing vCard
+## Project structure
 
-To install **vCard**, follow these steps:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
+```
+index.html              page layout and content
+assets/css/style.css    styles, light and dark theme
+assets/js/script.js     project tabs, theme switch and the site assistant
+data/projects.js        list of projects shown on the site
+assets/images/          project cover images
+assets/cv/              CV in PDF
+service-worker.js       offline cache
 ```
 
-Windows:
+## Run locally
 
 ```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
+git clone https://github.com/Qasim00760/My-portfolio.git
+cd My-portfolio
+python -m http.server 8000
 ```
+
+Then open http://localhost:8000.
 
 ## Contact
 
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
+- Email: qasimktk160@gmail.com
+- LinkedIn: [linkedin.com/in/qasim-learnai](https://www.linkedin.com/in/qasim-learnai)
+- GitHub: [github.com/Qasim00760](https://github.com/Qasim00760)
 
-## License
-
-MIT
+The original layout started from the open source vCard template by codewithsadee (MIT License).
