@@ -192,7 +192,7 @@ window.PROJECTS = [
     description: "My personal AI workspace. One app runs as a website with Groq and offline on my laptop with Ollama, from the same code. It has seven assistants: general chat, coding, data analysis of CSV and Excel files, a document library that answers with the file name and page number, image reading, English practice and writing tools. It takes voice input, reads answers aloud, can search the web with sources and installs on a phone.",
     tech: ["React", "TypeScript", "FastAPI", "Groq", "Whisper", "PostgreSQL", "Ollama"],
     image: "assets/images/qasim-ai-assistant.jpg?v=1",
-    github: "",
+    github: "https://github.com/Qasim00760/-qasim-ai-assistant-",
     live: ""
   },
 
