@@ -16,6 +16,18 @@
  * Tabs with no projects show a "Projects coming soon" message automatically.
  */
 window.PROJECTS = [
+  // ---- Featured: shown first in "All" and in its own tab ----
+  {
+    title: "Tasdeeq: AI Invoice Processing",
+    category: "ai-automation",
+    accent: "green",
+    description: "A finance team uploads invoices in English or Arabic as PDFs or photos. Gemini reads the fields, then Python rules check the totals and tax and flag duplicates, changed bank details and purchase order mismatches. A clerk corrects the data, a different person approves it, and it exports to Excel. On 72 synthetic test invoices, it read 95.6% of ten key fields correctly (English 100%, bilingual 99.6%, Arabic 87.2%).",
+    tech: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Supabase", "Gemini", "Groq", "Docker"],
+    image: "assets/images/tasdeeq-invoice-processing.jpg?v=1",
+    github: "https://github.com/Qasim00760/tasdeeq",
+    live: "https://tasdeeq-indol.vercel.app/"
+  },
+
   // ---- Data Analytics ----
   {
     title: "Student Marks Analysis",

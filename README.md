@@ -8,7 +8,7 @@ Live site: [qasim.devsil.com](https://qasim.devsil.com)
 
 ## What is on the site
 
-- 28 projects in six tabs: Data Analytics, Machine Learning, Computer Vision, Generative AI, AI Agents and AI Automation
+- 30 projects in six tabs: Data Analytics, Machine Learning, Computer Vision, Generative AI, AI Agents and AI Automation
 - A live demo and source code link for each project
 - Services, education, certification and contact details
 - A downloadable CV
