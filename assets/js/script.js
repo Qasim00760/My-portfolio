@@ -90,6 +90,7 @@ const projectCard = function (project) {
   if (project.accent === "violet") li.classList.add("project-card--violet");
   if (project.accent === "amber") li.classList.add("project-card--amber");
   if (project.accent === "teal") li.classList.add("project-card--teal");
+  if (project.accent === "rose") li.classList.add("project-card--rose");
 
   if (project.image) {
     const figure = el("figure", "project-img");

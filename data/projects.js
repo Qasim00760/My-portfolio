@@ -11,7 +11,7 @@
  *   image       - path to a screenshot in assets/images/
  *   github      - repository URL, or "" if none
  *   live        - live demo URL, or "" if none
- *   accent      - optional, "green", "coral", "violet", "amber" or "teal" gives the card a colored top edge and label
+ *   accent      - optional, "green", "coral", "violet", "amber", "teal" or "rose" gives the card a colored top edge and label
  *
  * Tabs with no projects show a "Projects coming soon" message automatically.
  */
@@ -184,6 +184,16 @@ window.PROJECTS = [
     image: "assets/images/ai-ad-maker.jpg?v=2",
     github: "https://github.com/Qasim00760/ai-ad-maker",
     live: "https://ai-ad-maker.vercel.app/"
+  },
+  {
+    title: "Qasim AI Assistant",
+    category: "generative-ai",
+    accent: "rose",
+    description: "My personal AI workspace. One app runs as a website with Groq and offline on my laptop with Ollama, from the same code. It has seven assistants: general chat, coding, data analysis of CSV and Excel files, a document library that answers with the file name and page number, image reading, English practice and writing tools. It takes voice input, reads answers aloud, can search the web with sources and installs on a phone.",
+    tech: ["React", "TypeScript", "FastAPI", "Groq", "Whisper", "PostgreSQL", "Ollama"],
+    image: "assets/images/qasim-ai-assistant.jpg?v=1",
+    github: "",
+    live: ""
   },
 
   // ---- AI Agents / AI Automation ----
