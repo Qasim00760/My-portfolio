@@ -16,7 +16,7 @@
  * Tabs with no projects show a "Projects coming soon" message automatically.
  */
 window.PROJECTS = [
-  // ---- Featured: shown first in "All" and in its own tab ----
+  // ---- Featured: shown first in "All" and first in their own tab ----
   {
     title: "Tasdeeq: AI Invoice Processing",
     category: "ai-automation",
@@ -26,6 +26,52 @@ window.PROJECTS = [
     image: "assets/images/tasdeeq-invoice-processing.jpg?v=1",
     github: "https://github.com/Qasim00760/tasdeeq",
     live: "https://tasdeeq-indol.vercel.app/"
+  },
+  {
+    title: "Helmet Violation Detection (FYP)",
+    category: "computer-vision",
+    description: "My final year project, rebuilt: a YOLOv8 model finds motorcycle riders without helmets in a live camera feed or photo, reads the number plate with OCR, and an officer confirms a numbered challan. Runs in the browser with WebGPU through ONNX Runtime Web.",
+    tech: ["YOLOv8", "ONNX Runtime Web", "WebGPU", "Tesseract.js", "React", "Node.js"],
+    image: "assets/images/helmet-violation-detection.jpg?v=1",
+    github: "https://github.com/Qasim00760/helmet-violation-detection",
+    live: "https://mq-helmet-violation-detection.netlify.app/"
+  },
+  {
+    title: "Pakistan Law Helper",
+    category: "generative-ai",
+    description: "Ask about Pakistani law in English, Urdu or Roman Urdu and get an answer taken only from the text of 11 laws, with the law, year and section for every point. Hybrid search finds the sections, and the app checks every citation before showing the answer.",
+    tech: ["Python", "Streamlit", "FAISS", "BM25", "Gemini", "Groq"],
+    image: "assets/images/pakistan-law-helper.jpg",
+    github: "https://github.com/Qasim00760/pakistan-law-helper",
+    live: "https://pk-law-guide.streamlit.app/"
+  },
+  {
+    title: "AI Business Development Agent",
+    category: "ai-agents",
+    description: "A team of agents takes a target list to booked meetings. They find and research leads, write a personal first email, send on a schedule, follow up once, sort every reply, ask interested leads qualifying questions and book a call on Cal.com. The owner approves the leads and a sample email before anything is sent.",
+    tech: ["React", "Express", "Supabase", "Groq", "Gemini", "Cal.com"],
+    image: "assets/images/ai-business-development-agent.jpg",
+    github: "https://github.com/Qasim00760/ai-business-development-agent",
+    live: "https://ai-business-development-agent.vercel.app/"
+  },
+  {
+    title: "WhatsApp AI Sales Agent",
+    category: "ai-automation",
+    accent: "amber",
+    description: "A sales assistant for Pawanda's customers on WhatsApp and the website chat. A customer writes something like \"mujhe running shoes chahiye\" in Roman Urdu, Urdu or English, and Gemini answers from the live Airtable product list with sizes, prices and the real product photos. The owner reads every chat in an inbox, can reply by hand and pause the assistant for one customer.",
+    tech: ["Gemini", "Airtable", "WhatsApp Business", "n8n", "Supabase", "React"],
+    image: "assets/images/whatsapp-ai-sales-agent.jpg?v=4",
+    github: "https://github.com/Qasim00760/style-submit",
+    live: "https://style-submit.lovable.app/chat"
+  },
+  {
+    title: "UK Used Car Price Prediction",
+    category: "machine-learning",
+    description: "Gradient Boosting model trained on 96k UK used car listings that prices a car from its make, model, age, mileage and specs to within 6.6% on average (R2 0.97).",
+    tech: ["Scikit-Learn", "Gradient Boosting", "Pandas", "Streamlit"],
+    image: "assets/images/car-price-prediction.jpg?v=4",
+    github: "https://github.com/Qasim00760/car-price-prediction",
+    live: "https://mq-car-price-prediction.streamlit.app/"
   },
 
   // ---- Data Analytics ----
@@ -67,15 +113,6 @@ window.PROJECTS = [
   },
 
   // ---- Machine Learning ----
-  {
-    title: "UK Used Car Price Prediction",
-    category: "machine-learning",
-    description: "Gradient Boosting model trained on 96k UK used car listings that prices a car from its make, model, age, mileage and specs to within 6.6% on average (R2 0.97).",
-    tech: ["Scikit-Learn", "Gradient Boosting", "Pandas", "Streamlit"],
-    image: "assets/images/car-price-prediction.jpg?v=4",
-    github: "https://github.com/Qasim00760/car-price-prediction",
-    live: "https://mq-car-price-prediction.streamlit.app/"
-  },
   {
     title: "TBM Penetration Prediction",
     category: "machine-learning",
@@ -122,15 +159,6 @@ window.PROJECTS = [
     image: "assets/images/parking-space-detector.jpg?v=1",
     github: "https://github.com/Qasim00760/parking-space-detector",
     live: "https://mq-parking-space-detector.netlify.app/"
-  },
-  {
-    title: "Helmet Violation Detection (FYP)",
-    category: "computer-vision",
-    description: "My final year project, rebuilt: a YOLOv8 model finds motorcycle riders without helmets in a live camera feed or photo, reads the number plate with OCR, and an officer confirms a numbered challan. Runs in the browser with WebGPU through ONNX Runtime Web.",
-    tech: ["YOLOv8", "ONNX Runtime Web", "WebGPU", "Tesseract.js", "React", "Node.js"],
-    image: "assets/images/helmet-violation-detection.jpg?v=1",
-    github: "https://github.com/Qasim00760/helmet-violation-detection",
-    live: "https://mq-helmet-violation-detection.netlify.app/"
   },
   {
     title: "Road Pothole Detection",
@@ -180,15 +208,6 @@ window.PROJECTS = [
     live: "https://talkreel-ai.vercel.app/"
   },
   {
-    title: "Pakistan Law Helper",
-    category: "generative-ai",
-    description: "Ask about Pakistani law in English, Urdu or Roman Urdu and get an answer taken only from the text of 11 laws, with the law, year and section for every point. Hybrid search finds the sections, and the app checks every citation before showing the answer.",
-    tech: ["Python", "Streamlit", "FAISS", "BM25", "Gemini", "Groq"],
-    image: "assets/images/pakistan-law-helper.jpg",
-    github: "https://github.com/Qasim00760/pakistan-law-helper",
-    live: "https://pk-law-guide.streamlit.app/"
-  },
-  {
     title: "AI Ad Maker",
     category: "generative-ai",
     description: "A small shop uploads one product photo and types one line, and gets a finished video ad. The app writes the script, reads it aloud and builds the video in the browser with FFmpeg: slow zoom or pan, text timed to the voice, and a closing card with the price. The owner approves each step.",
@@ -208,8 +227,7 @@ window.PROJECTS = [
     live: ""
   },
 
-  // ---- AI Agents / AI Automation ----
-  // Add entries with category "ai-agents" or "ai-automation" here.
+  // ---- AI Agents ----
   {
     title: "AI Social Media Content Agent",
     category: "ai-agents",
@@ -218,15 +236,6 @@ window.PROJECTS = [
     image: "assets/images/ai-social-agent.jpg",
     github: "https://github.com/Qasim00760/ai-social-agent",
     live: "https://ai-social-agent-cajm.vercel.app/"
-  },
-  {
-    title: "AI Business Development Agent",
-    category: "ai-agents",
-    description: "A team of agents takes a target list to booked meetings. They find and research leads, write a personal first email, send on a schedule, follow up once, sort every reply, ask interested leads qualifying questions and book a call on Cal.com. The owner approves the leads and a sample email before anything is sent.",
-    tech: ["React", "Express", "Supabase", "Groq", "Gemini", "Cal.com"],
-    image: "assets/images/ai-business-development-agent.jpg",
-    github: "https://github.com/Qasim00760/ai-business-development-agent",
-    live: "https://ai-business-development-agent.vercel.app/"
   },
   {
     title: "AI Presentation Designer Agent",
@@ -256,7 +265,7 @@ window.PROJECTS = [
     live: "https://ai-security-scanner-agent.vercel.app/"
   },
 
-  // AI Automation
+  // ---- AI Automation ----
   {
     title: "Shopify Listing Automation",
     category: "ai-automation",
@@ -266,16 +275,6 @@ window.PROJECTS = [
     image: "assets/images/shopify-listing-automation.jpg?v=4",
     github: "https://github.com/Qasim00760/style-submit",
     live: "https://style-submit.lovable.app/"
-  },
-  {
-    title: "WhatsApp AI Sales Agent",
-    category: "ai-automation",
-    accent: "amber",
-    description: "A sales assistant for Pawanda's customers on WhatsApp and the website chat. A customer writes something like \"mujhe running shoes chahiye\" in Roman Urdu, Urdu or English, and Gemini answers from the live Airtable product list with sizes, prices and the real product photos. The owner reads every chat in an inbox, can reply by hand and pause the assistant for one customer.",
-    tech: ["Gemini", "Airtable", "WhatsApp Business", "n8n", "Supabase", "React"],
-    image: "assets/images/whatsapp-ai-sales-agent.jpg?v=4",
-    github: "https://github.com/Qasim00760/style-submit",
-    live: "https://style-submit.lovable.app/chat"
   },
   {
     title: "AI Automation Agent",
