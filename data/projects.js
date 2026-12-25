@@ -30,10 +30,10 @@ window.PROJECTS = [
   {
     title: "Nigraan: AI Agent Monitoring",
     category: "ai-agents",
-    accent: "teal",
+    accent: "violet",
     description: "Shows what an AI agent did, tests it and stops bad releases. A Python SDK records every search, model call and cost, a test suite runs in GitHub Actions and fails the build when answers get worse, and risky actions wait for a person's approval. An MCP server lets AI assistants read the data. I ran it on my Pakistan Law Helper app: the traces showed the search was at fault, and after the fix it passed 65 of 70 test cases, up from 52.",
     tech: ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "MCP", "GitHub Actions"],
-    image: "assets/images/nigraan.jpg?v=1",
+    image: "assets/images/nigraan.jpg?v=2",
     github: "https://github.com/Qasim00760/nigraan",
     live: "https://nigraan-jade.vercel.app/"
   },
